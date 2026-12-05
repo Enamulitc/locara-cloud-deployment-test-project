@@ -10,7 +10,7 @@ pipeline's **Dockerfile** and **Build folder** at its folder.
 | `02-…` | Next: e.g. a Node/Python monolith with a database | planned |
 | `03-…` | Next: microservices (frontend + backend + worker) | planned |
 
-## Push to Git
+## Push to Git repo
 
 ```bash
 cd ~/locara-cloud-deployment-test-project
