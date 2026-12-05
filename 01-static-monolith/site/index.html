@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Locara test · static monolith</title>
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <main>
+    <p class="tag">01 · static monolith</p>
+    <h1>It's running on Locara.</h1>
+    <p class="lead">A plain HTML site in one nginx container, built from Git by a Locara pipeline.</p>
+
+    <dl id="info">
+      <dt>Served by</dt><dd id="instance">…</dd>
+      <dt>Server time</dt><dd id="time">…</dd>
+      <dt>Version</dt><dd>v1</dd>
+    </dl>
+
+    <p class="hint">Change <code>v1</code> in <code>site/index.html</code>, push, and watch the next build replace it.
+      Set the service to 2 copies and refresh: <em>Served by</em> changes between them.</p>
+
+    <nav>
+      <a href="/info">/info</a>
+      <a href="/healthz">/healthz</a>
+      <a href="/missing-page">a 404</a>
+    </nav>
+  </main>
+  <script src="/assets/app.js"></script>
+</body>
+</html>
